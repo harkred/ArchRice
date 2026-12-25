@@ -46,3 +46,9 @@ hl.window_rule({
 	float = true,
 })
 
+-- Program specific rules
+hl.layer_rule({
+  match        = { namespace = "^launcher$" },
+  blur         = true,
+  ignore_alpha = 0.5,
+})
