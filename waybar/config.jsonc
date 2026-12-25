@@ -1,0 +1,52 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 20,
+  
+  "modules-left": [
+    "hyprland/workspaces"
+  ],
+
+  "modules-center":[
+    "clock"
+  ],
+
+  "modules-right": [
+    "network#wifi",
+    "network#ethernet",
+    "bluetooth",
+    "pulseaudio"
+  ],
+
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate"
+  },
+
+  "network#wifi": {
+    "format-wifi": "Wi-Fi {signalStrength}%",
+    "format-disconnected": "Offline",
+    "format-disabled": "Disabled"
+  },
+
+  "network#ethernet": {
+    "format-ethernet": "LAN {ipaddr}",
+    "format-disconnected": "Offline",
+    "format-disabled": "Disabled"
+  },
+
+  "bluetooth": {
+    "format": "Bluetooth: {status}",
+    "format-connected": " Bluetooth: {num_connections} connected",
+    "tooltip": true,
+    "tooltip-format": "{controller_alias}\t{controller_address}",
+    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias}  {device_battery_percentage}%"
+  },
+
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "Muted"
+  }
+}

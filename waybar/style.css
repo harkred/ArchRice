@@ -1,0 +1,30 @@
+* {
+  font-family: "DejaVu Sans", sans-serif;
+  font-size: 13px;
+}
+
+window#waybar {
+  background-color: #00000080;
+  color: #ffffff;
+}
+
+#workspaces button {
+  border-radius: 0;
+  background-color: #00000090;
+}
+
+#workspaces button.active {
+  background-color: #ffffff80;
+  color: #000000;
+}
+
+#workspaces button:hover {
+  background: #ffffff90;
+  color: #000000;
+  box-shadow: inherit;
+  text-shadow: inherit;
+}
+
+#bluetooth {
+  margin: 0;
+}
