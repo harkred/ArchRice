@@ -26,13 +26,22 @@
   "network#wifi": {
     "format-wifi": "Wi-Fi {signalStrength}%",
     "format-disconnected": "Offline",
-    "format-disabled": "Disabled"
+    "format-disabled": "Disabled",
+    "interval": 5,
+    "tooltip": true,
+    "tooltip-format": "{ifname}",
+    "tooltip-format-wifi": "{essid}",
+    "tooltip-format-disconnected": "Disconnected"
   },
 
   "network#ethernet": {
     "format-ethernet": "LAN {ipaddr}",
     "format-disconnected": "Offline",
-    "format-disabled": "Disabled"
+    "format-disabled": "Disabled",
+    "interval": 5,
+    "tooltip": true,
+    "tooltip-format-ethernet": "{ifname} ({ipaddr})",
+    "tooltip-format-disconnected": "Disconnected"
   },
 
   "bluetooth": {
