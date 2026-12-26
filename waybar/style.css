@@ -22,13 +22,6 @@ window#waybar {
   color: #000000;
 }
 
-#workspaces button:hover {
-  background: #ffffff;
-  color: #000000;
-  box-shadow: inherit;
-  text-shadow: inherit;
-}
-
 #bluetooth {
   margin: 0;
 }
