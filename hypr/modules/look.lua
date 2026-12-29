@@ -25,15 +25,15 @@ hl.config({
 		rounding_power = 1,
 
 		-- Change transparency of focused and unfocused windows
-		active_opacity = 0.90,
-		inactive_opacity = 0.90,
+		active_opacity = 1.0,
+		inactive_opacity = 1.0,
 
 		shadow = {
 			enabled = false,
 		},
 
 		blur = {
-			enabled = true,
+			enabled = false,
 			size = 8,
 			passes = 2,
       new_optimizations = true,
